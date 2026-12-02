@@ -1,0 +1,26 @@
+//-----------------------------------------------------------------------------
+//	SERVER_PORTAL.VPC
+//
+//	Project Script
+//-----------------------------------------------------------------------------
+
+$Macro GAMENAME 	"portal"
+$Macro GENERATED_PROTO_DIR	"$SRCDIR\game\server\$GAMENAME\generated_proto"
+$Macro OUTBINNAME	"server"
+$Macro SPROJ		"Server (Portal)"
+$Macro SRVSRCDIR	"."
+
+$Include "server_portal_base.vpc"
+
+$Project "Server (Portal)"
+{
+	$Folder	"Source Files"
+	{
+		$Folder	"Portal"
+		{
+			$File	"portal\portal_client.cpp"
+			$File	"$SRCDIR\game\shared\portal\portal_gamerules.cpp"
+			$File	"$SRCDIR\game\shared\portal\portal_gamerules.h"
+		}
+	}
+}

@@ -1,0 +1,34 @@
+//-----------------------------------------------------------------------------
+//	CLIENT_PORTAL.VPC
+//
+//	Project Script
+//-----------------------------------------------------------------------------
+
+$Macro GAMENAME 	"portal"
+
+$Macro OUTBINDIR	"$SRCDIR\..\game\$GAMENAME\bin"
+$Macro OUTCEGDIR	"$SRCDIR\..\game\$GAMENAME\bin\ceg"		[$WINDOWS && $CEG]
+$Macro DEVKITBINDIR	"$GAMENAME\bin"							[$X360]
+
+$Macro PROJNAME		"Client (Portal)"
+$Macro OUTBINNAME	"client"
+$Macro GENERATED_PROTO_DIR	"$SRCDIR\game\$OUTBINNAME\generated_proto"
+$include "$SRCDIR\vpc_scripts\source_dll_base.vpc"
+
+$Conditional INCLUDE_SCALEFORM "0"
+$Conditional PANORAMA_ENABLE   "0"	[ $WIN32 || $OSXALL || ( $LINUX && !$DEDICATED ) ]
+
+$Include "client_portal_base.vpc"
+$include "$SRCDIR\game\shared\portal\portal_usermessages_include.vpc"
+
+$Project "Client (Portal)"
+{
+	$Folder	"Source Files"
+	{
+		$Folder	"Portal"
+		{
+			$File	"$SRCDIR\game\shared\portal\portal_gamerules.cpp"
+			$File	"$SRCDIR\game\shared\portal\portal_gamerules.h"
+		}
+	}
+}

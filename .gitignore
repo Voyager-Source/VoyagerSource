@@ -1,0 +1,206 @@
+# ------------------------------------------------------------
+# Visual Studio / MSBuild
+# ------------------------------------------------------------
+src/.vs/
+#[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[xX]64/
+[xX]86/
+[Aa]RM/
+[Aa]RM64/
+
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.VC.opendb
+*.sdf
+*.opensdf
+*.opendb
+*.sdf
+*.pdb
+*.idb
+*.ipch
+*.pch
+*.obj
+*.o
+*.iobj
+*.ipdb
+*.ilk
+*.exp
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.scc
+*.tmp_proj
+UpgradeLog.htm
+UpgradeLog*.XML
+
+ *.sln
+ *.vcxproj
+*.vcxproj.filters
+ *.vcxproj.user
+
+# ------------------------------------------------------------
+# CMake
+# ------------------------------------------------------------
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+Makefile
+.ninja_deps
+.ninja_log
+build.ninja
+.ninja/
+
+# CMake generated files in nested build directories
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/CTestTestfile.cmake
+
+# ------------------------------------------------------------
+# VPC / generated project files
+# ------------------------------------------------------------
+*.vpc_crc
+*.vpc.sentinel
+*.vpc_cache
+_vpc_/
+**/_vpc_/
+
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.mak
+*.xcodeproj/
+
+# ------------------------------------------------------------
+# Compiled binaries and libraries
+# ------------------------------------------------------------
+*.pdb
+*.ilk
+*.exp
+*.o
+*.obj
+*.pch
+*.idb
+*.ipdb
+*.iobj
+*.dbg
+*.dSYM/
+
+**/Debug*/
+**/Release*/
+**/Profile*/
+**/Final*/
+**/obj*/
+
+# ------------------------------------------------------------
+# Source shader build intermediates / caches
+# ------------------------------------------------------------
+*.fxc
+*.fxo
+*.vcs.tmp
+src/materialsystem/stdshaders/filelist.txt
+src/materialsystem/stdshaders/filelistgen.txt
+src/materialsystem/stdshaders/filestocopy.txt
+src/materialsystem/stdshaders/inclist.txt
+src/materialsystem/stdshaders/uniquefilestocopy.txt
+src/materialsystem/stdshaders/vcslist.txt
+src/materialsystem/stdshaders/shaders/
+src/materialsystem/stdshaders/fxctmp9_360_tmp/
+src/materialsystem/stdshaders/fxctmp9_tmp/
+src/materialsystem/stdshaders/vshtmp9_tmp/
+
+# ------------------------------------------------------------
+# Generated Source / VScript files
+# ------------------------------------------------------------
+*_nut.h
+src/vscript/languages/squirrel/vsquirrel/init_nut.h
+valveetwproviderEvents*
+**/generated_proto/
+**/generated_proto_panorama_text_base/
+
+# ------------------------------------------------------------
+# Runtime-generated game files
+# ------------------------------------------------------------
+*/cfg/config.cfg
+*/cfg/video.txt
+*/cfg/videodefaults.txt
+
+# Save games, demos and temporary runtime data
+save/
+saves/
+SAVE/
+*/save/
+*/saves/
+*/SAVE/
+*.dem
+*.dem.bz2
+*.sav
+*.360.sav
+*.vdf.tmp
+*.log
+*.mdmp
+*.dmp
+
+*.ain
+*.nav
+*.prt
+*.vmx
+
+# ------------------------------------------------------------
+# IDEs and editors
+# ------------------------------------------------------------
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-workspace
+*.sublime-project
+
+# ------------------------------------------------------------
+# OS-generated files
+# ------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.temp
+*.temp.*
+
+# ------------------------------------------------------------
+# Local-only files / secrets
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.local
+
+src_old/
+game/platform/
+*/voice_ban.dt

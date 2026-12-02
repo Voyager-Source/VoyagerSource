@@ -50,10 +50,16 @@ Make sure to report a bug if nobody else has.
 1. git clone the repo
 2. Create the solution with CreateSolution_portal2.bat
 
+## TODO
+* Get EP3 building and working
+* Fix puzzlemaker by using P2ACE decomp
+* Fix steam controller support
+* Fix CSGO build - currently a lot of code has been commented out or ifdefed, but some may not be properly ifdefed.
+
 ## Credits
 * Developers at Valve - For making the source engine
 * Nillerusr - for making source-engine
-* Kisak Strike by SwagSoftware
+* Kisak Strike by SwagSoftware - vphysics fixes and cmake code
 ### Contributors
 And all contributors working on the project including:
 * Pepemimi / Zv
